@@ -1,0 +1,46 @@
+{
+  "name": "create-fullstack-app",
+  "version": "1.0.0",
+  "description": "A CLI tool to create a full-stack Next.js application with authentication, database, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "create-fullstack-app": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nextjs",
+    "template",
+    "fullstack",
+    "typescript",
+    "drizzle",
+    "auth",
+    "cli"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.2.0",
+    "replace-in-file": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/inquirer": "^9.0.7",
+    "@types/fs-extra": "^11.0.4",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "template/**/*"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
