@@ -61,9 +61,10 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files
-.env*.local
+# env files
 .env
+.env.*
+!.env.example
 
 # vercel
 .vercel
@@ -74,6 +75,9 @@ next-env.d.ts
 
 # drizzle
 /drizzle
+
+# supabase local
+supabase/.temp/
 
 # IDE
 .vscode
